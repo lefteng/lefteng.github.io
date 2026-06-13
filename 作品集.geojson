@@ -1,0 +1,70 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "天安门广场",
+        "type": "游玩",
+        "visit_date": "2026-05-01",
+        "remark": "五一假期打卡"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.397, 39.904]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "故宫博物院",
+        "type": "游玩",
+        "visit_date": "2026-05-01",
+        "remark": "参观古建筑群"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.396, 39.916]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "南锣鼓巷",
+        "type": "美食",
+        "visit_date": "2026-05-10",
+        "remark": "特色小吃体验"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.403, 39.937]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "奥林匹克森林公园",
+        "type": "运动",
+        "visit_date": "2026-05-20",
+        "remark": "慢跑健身"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.398, 40.025]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "三里屯",
+        "type": "休闲",
+        "visit_date": "2026-06-01",
+        "remark": "逛街休闲"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.456, 39.933]
+      }
+    }
+  ]
+}
